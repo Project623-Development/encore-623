@@ -1,2 +1,2 @@
-# encore-623
-ENCORE 623 — Safari-first karaoke and vocal practice PWA.
+# ENCORE 623 — v0.1
+Safari-first karaoke and vocal practice. Static PWA, no account, no backend, no paid dependencies. Import authorized audio/video and optional LRC lyrics; record microphone, download voice take, practice matching a target pitch. Local history, colors and singer rotation. Battle is currently a single-player pitch challenge; duet and party share one device. No commercial tracks are bundled or fetched. Scores are experimental and measure matching the target only. Imported media, lyrics and recordings are session-only; history stores metadata locally. HTTPS is required for microphone access on Safari. To deploy, publish repository root on GitHub Pages. 
